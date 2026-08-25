@@ -190,13 +190,5 @@ Run all cells top to bottom — the notebook loads `Message_Intelligence_Dataset
 
 ---
 
-## 👤 Author
-
-**Data Science Project** — Message Intelligence System
-*Supervised Learning · Probability Theory · Classification*
-
-<div align="center">
-
-⭐ **If this project helped you, consider giving the repo a star!** ⭐
 
 </div>
